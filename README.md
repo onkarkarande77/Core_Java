@@ -7,7 +7,7 @@ This repository is designed for **students, beginners, and Java developers** who
 ---
 
 # 📖 About This Repository
-
+ 
 The **Core_Java** repository contains numerous Java programs that demonstrate the concepts of Core Java from beginner to intermediate level. It includes examples of Java syntax, OOP concepts, collections, multithreading, file handling, JDBC, algorithms, and mini-projects.
 
 Whether you're preparing for interviews, improving problem-solving skills, or learning Java from scratch, this repository provides a structured learning path with practical implementations.
