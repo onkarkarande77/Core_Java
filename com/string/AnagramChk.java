@@ -3,13 +3,13 @@ package com.string;
 import java.util.Arrays;
 
 public class AnagramChk {
-
+ 
 	public static void main(String[] args) {
  
 		//simple string
 		
 		String str1="silent";
-		String str2="listen";
+		String str2="listen"; 
 		
 	   char []a1=str1.toCharArray();
 	   char []a2=str2.toCharArray();

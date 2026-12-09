@@ -2,12 +2,12 @@ package com.revise.string;
 
 public class StringBasic {
  public static void main(String[] args) {
-	
+	 
 	 String s="onkar";
 	 //length
 	 System.out.println( s.length());
 	 //char index
-	 System.out.println(s.charAt(1));
+	 System.out.println(s.charAt(1)); 
 	 //join to String
 	 System.out.println(s.concat(" karande"));
 	 //equals
